@@ -1,3 +1,14 @@
 .DS_Store
 /dist
 /node_modules
+/.vscode
+
+# Standard Yarn Modern setup (Non-Zero-Installs)
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
